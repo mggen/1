@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>MGGEN | دليل كاميرات المراقبة والإكسسوارات</title>
+
+  <meta name="description"
+        content="دليل MGGEN لكاميرات المراقبة وأنظمة التسجيل والإكسسوارات، مع نقاط للمراجعة قبل الشراء وروابط المنتجات على أمازون.">
+
+  <meta name="theme-color" content="#0b1220">
+
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b1220;
+      --panel: #131f32;
+      --text: #f2f6fc;
+      --muted: #bdcadd;
+      --accent: #7ee7ce;
+      --border: #30415a;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-padding-top: 20px;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Tahoma, Arial, sans-serif;
+      line-height: 1.85;
+    }
+
+    a {
+      color: var(--accent);
+    }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid #ffda79;
+      outline-offset: 5px;
+    }
+
+    .wrap {
+      width: min(1120px, calc(100% - 32px));
+      margin-inline: auto;
+    }
+
+    .skip {
+      position: absolute;
+      top: -100px;
+      right: 16px;
+      padding: 10px 16px;
+      background: var(--accent);
+      color: var(--bg);
+      z-index: 10;
+    }
+
+    .skip:focus {
+      top: 10px;
+    }
+
+    .top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      padding-block: 22px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .brand {
+      color: var(--text);
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-decoration: none;
+    }
+
+    nav {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    nav a {
+      text-decoration: none;
+    }
+
+    .hero {
+      padding-block: clamp(30px, 6vw, 65px);
+      max-width: 850px;
+    }
+
+    .badge,
+    .tag {
+      display: inline-block;
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      color: var(--accent);
+      font-size: .85rem;
+    }
+
+    h1 {
+      margin: 16px 0;
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      line-height: 1.45;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      margin-top: 0;
+    }
+
+    h3 {
+      font-size: 1.12rem;
+      line-height: 1.65;
+    }
+
+    p {
+      margin-block: 10px;
+    }
+
+    .muted,
+    .card p,
+    .tips p {
+      color: var(--muted);
+    }
+
+    .schedule {
+      color: var(--accent);
+      font-weight: bold;
+    }
+
+    .panel,
+    .card,
+    .tips article {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+    }
+
+    .disclosure {
+      border-right: 4px solid var(--accent);
+    }
+
+    .disclosure p {
+      margin-bottom: 0;
+    }
+
+    main > section {
+      margin-block: 34px;
+    }
+
+    .grid,
+    .tips {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+    }
+
+    .card h3 {
+      margin-bottom: 4px;
+    }
+
+    .card p {
+      margin-bottom: 22px;
+    }
+
+    .buy {
+      display: block;
+      width: 100%;
+      margin-top: auto;
+      padding: 13px 14px;
+      border: 2px solid transparent;
+      border-radius: 12px;
+      background: var(--accent);
+      color: #08251e;
+      font-weight: bold;
+      text-align: center;
+      text-decoration: none;
+    }
+
+    .buy:hover {
+      background: #b3f5e4;
+    }
+
+    .affiliate {
+      display: block;
+      width: 100%;
+      margin-top: 10px;
+      color: var(--muted);
+      font-size: .82rem;
+      text-align: center;
+    }
+
+    .privacy {
+      margin-block: 32px;
+    }
+
+    summary {
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    footer {
+      padding-block: 24px 35px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      text-align: center;
+      font-size: .9rem;
+    }
+
+    @media (min-width: 640px) {
+      .grid,
+      .tips {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 1000px) {
+      .grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <a class="skip" href="#products">انتقل إلى المنتجات</a>
+
+  <header class="wrap top">
+    <a class="brand" href="#home">
+      <bdi>MGGEN</bdi>
+    </a>
+
+    <nav aria-label="القائمة الرئيسية">
+      <a href="#guide">قبل الشراء</a>
+      <a href="#products">المنتجات</a>
+      <a href="#privacy">الخصوصية</a>
+    </nav>
+  </header>
+
+  <main class="wrap" id="home">
+
+    <section class="hero" aria-labelledby="page-title">
+      <span class="badge"><bdi>#mggen</bdi> — تقنية وحماية</span>
+
+      <h1 id="page-title">
+        اختَر كاميرا المراقبة المناسبة لاحتياجك
+      </h1>
+
+      <p class="muted">
+        كاميرات، أجهزة تسجيل وإكسسوارات في مكان واحد،
+        مع نقاط تراجعها قبل الشراء وروابط لمعرفة التفاصيل
+        والسعر على أمازون.
+      </p>
+
+      <p class="schedule">
+        موعد البث اليومي: ٨ مساءً بتوقيت مصر
+      </p>
+    </section>
+
+    <aside class="panel disclosure" aria-label="إفصاح التسويق بالعمولة">
+      <strong>توضيح مهم بخصوص روابط الشراء</strong>
+
+      <p>
+        روابط المنتجات في هذه الصفحة روابط تسويق بالعمولة.
+        بصفتي شريكًا لأمازون، أكسب من المشتريات المؤهلة.
+      </p>
+
+      <p lang="en" dir="ltr">
+        As an Amazon Associate I earn from qualifying purchases.
+      </p>
+    </aside>
+
+    <section id="guide" aria-labelledby="guide-title">
+      <h2 id="guide-title">قبل ما تشتري</h2>
+
+      <div class="tips">
+        <article>
+          <h3>١. حدّد الاستخدام</h3>
+          <p>
+            هل تحتاج تصوير مدخل أم غرفة أم سيارة؟
+            حدّد مكان التركيب وزاوية التصوير المطلوبة
+            قبل مقارنة الأجهزة، مع احترام خصوصية الآخرين.
+          </p>
+        </article>
+
+        <article>
+          <h3>٢. راجع التوافق</h3>
+          <p>
+            طابق نوع الكاميرا ودقتها وطريقة توصيلها
+            ومصدر طاقتها مع جهاز التسجيل.
+            لا تعتمد على تشابه الأسماء فقط.
+          </p>
+        </article>
+
+        <article>
+          <h3>٣. احسب التجهيزات كاملة</h3>
+          <p>
+            تحقق مما يتضمنه العرض: هل تحتاج كارت ذاكرة،
+            قرص تخزين، محول كهرباء أو كابلات منفصلة؟
+            راجع كذلك بيانات البائع والضمان.
+          </p>
+        </article>
+
+        <article>
+          <h3>٤. راجع حماية الجهاز</h3>
+          <p>
+            قبل الشراء، راجع طريقة تحديث الجهاز وخيارات
+            حماية الحساب وإدارة صلاحيات المشاهدة
+            في دليل الشركة المصنّعة.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section id="products" aria-labelledby="products-title">
+      <h2 id="products-title">المنتجات وروابط التفاصيل</h2>
+
+      <p class="muted">
+        الأسماء مختصرة للتعريف بالمنتجات.
+        راجع الموديل والمواصفات ومحتويات العرض على أمازون.
+        الملاحظات التالية نقاط للفحص وليست نتائج اختبار شخصي.
+      </p>
+
+      <div class="grid">
+
+        <!-- 01 -->
+        <article class="card">
+          <span class="tag">كاميرات منزلية</span>
+          <h3>كاميرا تابو 200</h3>
+          <p>
+            راجع طريقة الاتصال وخيارات التخزين،
+            ومتطلبات بطاقة الذاكرة، وهل إمكانات الموديل
+            تناسب المساحة المطلوب مراقبتها.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B09eq39OI"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 02 -->
+        <article class="card">
+          <span class="tag">تخزين وإكسسوارات</span>
+          <h3>كارت ميموري للكاميرا</h3>
+          <p>
+            طابق نوع الكارت وسعته وسرعة الكتابة مع دليل
+            الكاميرا، وراجع ملاءمته للتسجيل المستمر
+            قبل الاختيار.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B0j3oEkGp"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 03 -->
+        <article class="card">
+          <span class="tag">كاميرات بعدستين</span>
+          <h3>كاميرا دوبل لينس</h3>
+          <p>
+            تحقق من وظيفة كل عدسة وطريقة عرض الصورة،
+            وراجع دقة التسجيل لكل عدسة وطريقة التخزين
+            بدل الاعتماد على شكل الكاميرا فقط.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B03VJ2mIt"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 04 -->
+        <article class="card">
+          <span class="tag">كاميرات داخلية</span>
+          <h3>كاميرا داخلية ٢ ميجا أنالوج</h3>
+          <p>
+            قبل إضافتها لنظامك، طابق صيغة الإشارة
+            والدقة ومصدر الطاقة مع جهاز التسجيل
+            وطريقة التوصيل الموجودة لديك.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B0dapiC37"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 05 -->
+        <article class="card">
+          <span class="tag">كاميرات داخلية</span>
+          <h3>كاميرا داخلية ٢ ميجا <bdi>IP</bdi></h3>
+          <p>
+            راجع توافق الموديل مع جهاز التسجيل الشبكي
+            وطريقة التغذية الكهربائية، وتحقق من دعم
+            PoE قبل شراء ملحقات على هذا الأساس.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B0gpf72P8"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 06 -->
+        <article class="card">
+          <span class="tag">كاميرات خارجية</span>
+          <h3>كاميرا خارجية ٢ ميجا أنالوج</h3>
+          <p>
+            تحقق من تصنيف مقاومة الطقس وطريقة حماية
+            التوصيلات، ثم راجع توافق الكاميرا
+            مع جهاز التسجيل قبل الشراء.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B0bY88NNr"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 07 -->
+        <article class="card">
+          <span class="tag">كاميرات خارجية</span>
+          <h3>كاميرا خارجية ٢ ميجا <bdi>IP</bdi></h3>
+          <p>
+            راجع مقاومة الظروف الخارجية ونوع التغذية،
+            وطريقة الربط مع شبكة المكان وجهاز التسجيل،
+            ومتطلبات الكابلات المناسبة.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B0cL0vcY5"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 08 -->
+        <article class="card">
+          <span class="tag">أجهزة تسجيل</span>
+          <h3>جهاز <bdi>DVR</bdi> — ٤ قنوات</h3>
+          <p>
+            راجع عدد قنوات التسجيل وصيغ الإشارة
+            والدقات المدعومة، وتأكد هل يتضمن العرض
+            قرص تخزين أم يُشترى منفصلًا.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B0fb7BcIS"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 09 -->
+        <article class="card">
+          <span class="tag">أجهزة تسجيل</span>
+          <h3>جهاز <bdi>NVR</bdi> — ٤ قنوات</h3>
+          <p>
+            راجع عدد القنوات وتوافق الكاميرات،
+            ولا تفترض وجود منافذ PoE أو قرص تخزين
+            ضمن العرض قبل قراءة التفاصيل.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B0cAW1cr6"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 10 -->
+        <article class="card">
+          <span class="tag">طاقة شمسية</span>
+          <h3>كاميرا طاقة شمسية</h3>
+          <p>
+            راجع متطلبات شحن البطارية ومكان تثبيت اللوح،
+            وتحقق من طريقة الاتصال: هل يحتاج الموديل
+            شبكة Wi-Fi أم شريحة بيانات؟
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B0dtOCDUq"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 11 -->
+        <article class="card">
+          <span class="tag">كاميرات سيارات</span>
+          <h3>داش كام</h3>
+          <p>
+            راجع زاوية التصوير ونوع بطاقة الذاكرة،
+            وهل يتوفر وضع مراقبة الركن،
+            وما إذا كان يحتاج تجهيزات كهرباء إضافية.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B08JMvQEG"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+        <!-- 12 -->
+        <article class="card">
+          <span class="tag">حماية المداخل</span>
+          <h3>كاميرا عين سحرية</h3>
+          <p>
+            راجع سماكة الباب ومقاس فتحة التركيب
+            وطريقة التغذية، وتحقق من ملاءمة الموديل
+            لبابك قبل الشراء.
+          </p>
+          <a class="buy"
+             href="https://link.amazon/B0eLZ6R6u"
+             target="_blank"
+             rel="sponsored nofollow noopener">
+            التفاصيل والسعر على أمازون ↗
+          </a>
+          <small class="affiliate">رابط تسويق بالعمولة</small>
+        </article>
+
+      </div>
+    </section>
+
+    <section class="panel" aria-labelledby="purchase-title">
+      <h2 id="purchase-title">راجع العرض قبل إتمام الطلب</h2>
+      <p class="muted">
+        تحقق من اسم الموديل ومحتويات العبوة والبائع والضمان
+        والسعر النهائي على أمازون. هذه الصفحة ليست جهة البيع،
+        والشراء والدفع وخدمة الطلب تتم على أمازون.
+      </p>
+    </section>
+
+    <details class="panel privacy" id="privacy">
+      <summary>الخصوصية وطبيعة الصفحة</summary>
+
+      <p class="muted">
+        لا يضيف كود هذه الصفحة نماذج لجمع البيانات
+        أو أدوات تحليلات أو ملفات تعريف ارتباط.
+        قد يعالج مزود الاستضافة بيانات تقنية عند زيارة الصفحة.
+      </p>
+
+      <p class="muted">
+        عند الضغط على رابط منتج تنتقل إلى موقع خارجي،
+        وقد تُستخدم تقنيات تتبع لإسناد المشتريات والعمولات،
+        وفق سياسات ذلك الموقع وإعدادات الخصوصية الخاصة بك.
+      </p>
+
+      <p class="muted">
+        MGGEN دليل مستقل، وليس الموقع الرسمي لأمازون
+        أو للشركات المصنّعة.
+      </p>
+    </details>
+
+  </main>
+
+  <footer class="wrap">
+    <bdi>MGGEN · #mggen</bdi>
+    <p>محتوى تقني عن كاميرات المراقبة وأنظمة الحماية.</p>
+    <p lang="en" dir="ltr">
+      As an Amazon Associate I earn from qualifying purchases.
+    </p>
+  </footer>
+</body>
+</html>
